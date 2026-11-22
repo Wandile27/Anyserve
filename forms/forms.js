@@ -62,7 +62,7 @@ if(id==="hub"){
   app.innerHTML=hero("Request forms","Tell us what you need.","Pick the form that fits. The more detail you give, the faster and more accurate our quote.")+`<section class="alt" style="padding:48px 0 90px"><div class="w"><div class="cd" style="margin-top:0">${Object.entries(FORMS).map(([k,f])=>`<a class="c" href="${k}.html">${icon(f.icon)}<h3>${f.title}</h3><p>${f.desc}</p><span class="lb" style="margin-top:8px">Open form &rarr;</span></a>`).join("")}</div></div></section>`;
 }else{
 const F=FORMS[id];
-const secs=[...F.secs,{t:F.secs.length+1+". Confirm",d:"",f:[Ag("consent","Consent",["I agree that AnyServe may store and use this information to respond to my request (POPIA). See the privacy notice."])]}];
+const secs=[...F.secs,{t:F.secs.length+1+". Confirm",d:"",f:[Ag("consent","Consent",["I agree that AnyServe may store and use this information to respond to my request (POPIA). See the privacy policy."])]}];
 const KEY="anyserve_"+id+"_v1";
 app.innerHTML=hero(F.eyebrow,F.title,F.desc)+`<div class="f-bar"><div class="w f-wrap"><div class="f-prog"><i id="pg"></i></div><small id="pt"></small></div></div>
 <section class="alt" style="padding:36px 0 90px"><div class="w f-wrap">${F.info?`<p class="f-note">${F.info}</p>`:""}<form id="f" novalidate></form>

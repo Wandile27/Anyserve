@@ -60,3 +60,14 @@ footer{background:var(--n2);color:#8ea6c4;padding:56px 0 calc(36px + env(safe-ar
 .card-photo{width:calc(100% + 60px);max-width:none;height:190px;object-fit:cover;margin:-30px -30px 12px;border-radius:19px 19px 0 0}
 .c{overflow:hidden}
 @media(max-width:560px){.photo-panel img{height:260px}.card-photo{height:170px}}
+
+/* pricing + quote notes */
+.pp{font:600 .85rem var(--m);letter-spacing:.06em;color:var(--sl)}.pp b{display:block;font:800 clamp(1.8rem,3vw,2.3rem) var(--h);letter-spacing:-.02em;color:var(--n);margin-top:2px}
+.fl{list-style:none;padding:0;margin:8px 0 18px;display:grid;gap:8px;font-size:.95rem;color:var(--sl)}.fl li{display:flex;gap:10px}.fl li:before{content:"✓";color:var(--b);font-weight:800}
+.c .btn{margin-top:auto;align-self:flex-start}
+.pn{margin:26px 0 0;max-width:78ch;font-size:.9rem;color:var(--sl);border-left:3px solid var(--b);padding-left:14px}
+.rq{display:block;margin-top:16px;font:500 .68rem var(--m);letter-spacing:.12em;color:var(--sl)}
+.legal{max-width:760px}.legal h2{font-size:1.35rem;margin:2em 0 .4em}.legal p,.legal li{color:var(--sl)}.legal mark{background:#fff3c4;color:#5b4500;padding:0 5px;border-radius:4px;font-weight:600}
+.dn{margin:18px 0 0;display:inline-block;font:500 .7rem var(--m);letter-spacing:.1em;padding:7px 12px;border-radius:99px;background:#ffffff1f;color:#c8dcf7}
+
+@media(min-width:1100px){.cd.p4{grid-template-columns:repeat(4,1fr)}}

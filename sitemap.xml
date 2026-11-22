@@ -1,7 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://anyserve.co.za/</loc><priority>1.0</priority></url>
-  <url><loc>https://anyserve.co.za/forms/</loc><priority>0.6</priority></url>
-  <url><loc>https://anyserve.co.za/privacy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://anyserve.co.za/forms/hardware.html</loc><priority>0.5</priority></url>
+  <url><loc>https://anyserve.co.za/</loc></url>
+  <url><loc>https://anyserve.co.za/it-services.html</loc></url>
+  <url><loc>https://anyserve.co.za/networking.html</loc></url>
+  <url><loc>https://anyserve.co.za/cctv.html</loc></url>
+  <url><loc>https://anyserve.co.za/solutions.html</loc></url>
+  <url><loc>https://anyserve.co.za/websites.html</loc></url>
+  <url><loc>https://anyserve.co.za/anytill.html</loc></url>
+  <url><loc>https://anyserve.co.za/quote.html</loc></url>
+  <url><loc>https://anyserve.co.za/forms/</loc></url>
+  <url><loc>https://anyserve.co.za/terms.html</loc></url>
+  <url><loc>https://anyserve.co.za/privacy.html</loc></url>
+  <url><loc>https://anyserve.co.za/refunds.html</loc></url>
 </urlset>

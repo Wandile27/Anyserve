@@ -1,0 +1,1 @@
+document.querySelectorAll('[data-p]').forEach(function(e){e.textContent=AS.P(e.dataset.p)});
