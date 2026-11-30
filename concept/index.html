@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>AnyServe | IT, networks, CCTV, websites and tills in Richards Bay</title>
+<meta name="description" content="One local team for your business tech in Richards Bay and KZN: IT support, Wi-Fi, CCTV, websites and the AnyTill point of sale. Build your setup and see the price straight away.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B1F3A">
+<link rel="icon" href="anyserve-mark.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--navy2:#12315c;--blue:#1262CC;--blueh:#0E4EA3;--node:#38A5FF;--sky:#8CC0EE;--frost:#DCE8F4;--mist:#EEF3F8;--slate:#35465A;--line:#d5e0ec;--ok:#1f9d63;--wa:#1faa59;--r:18px;--sh:0 18px 50px -24px #0b1f3a66}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 Inter,system-ui,sans-serif;color:var(--navy);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.disp{font-family:"Bricolage Grotesque",Inter,sans-serif;line-height:1.08;letter-spacing:-.02em}
+a{color:inherit}
+.w{width:min(1160px,100% - 32px);margin-inline:auto}
+section{padding:clamp(64px,9vw,112px) 0}
+.lb{display:inline-block;font:700 .74rem/1 Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.dark .lb{color:var(--node)}
+h2{font-size:clamp(2rem,4.6vw,3.2rem);margin:12px 0 14px}
+.sub{color:var(--slate);max-width:60ch;font-size:1.06rem}
+.dark{background:var(--navy);color:#fff}.dark .sub{color:#b9c9de}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:1rem;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.bp{background:var(--blue);color:#fff}.bp:hover{background:var(--blueh)}
+.bn{background:var(--node);color:var(--navy)}
+.bw{background:var(--wa);color:#fff}
+.bo{border-color:currentColor;background:transparent}
+.btn svg{width:20px;height:20px}
+/* nav */
+header{position:sticky;top:0;z-index:30;background:#0b1f3aee;backdrop-filter:blur(10px);color:#fff}
+.nv{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.nv img{height:34px;display:block}
+.nv nav{display:flex;gap:26px;font-weight:600;font-size:.95rem}
+.nv nav a{text-decoration:none;opacity:.85}.nv nav a:hover{opacity:1;color:var(--node)}
+.nv .btn{padding:10px 18px;font-size:.92rem}
+@media(max-width:860px){.nv nav{display:none}}
+/* hero */
+.hero{background:radial-gradient(900px 560px at 85% 0,#167bff40,transparent 60%),linear-gradient(165deg,var(--navy2),var(--navy) 65%);color:#fff;padding:clamp(56px,8vw,96px) 0 clamp(64px,8vw,100px);overflow:hidden}
+.hg{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+@media(max-width:900px){.hg{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800}
+.hero h1 em{font-style:normal;color:var(--node)}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.22rem);color:#c4d3e6;margin:22px 0 30px;max-width:46ch}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
+.chip{border:1px solid #ffffff2e;background:#ffffff0d;border-radius:999px;padding:8px 14px;font-size:.86rem;color:#dbe6f3}
+.chip b{color:#fff}
+.net{width:100%;max-width:520px;justify-self:center}
+.net .ln{stroke:#38a5ff55;stroke-width:2;fill:none}
+.net .pl{stroke:var(--node);stroke-width:3;fill:none;stroke-dasharray:6 200;animation:flow 3.2s linear infinite}
+.net .nd rect{fill:#0f2a4d;stroke:#38a5ff80}
+.net .nd text{fill:#fff;font:600 13px Inter,sans-serif}
+.net .nd .ic{fill:none;stroke:var(--node);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.net .hub{fill:#0b1f3a;stroke:var(--node);stroke-width:2}
+.net .ring{fill:none;stroke:var(--node);opacity:.5;animation:ring 3s ease-out infinite;transform-origin:260px 210px}
+@keyframes flow{to{stroke-dashoffset:-206}}
+@keyframes ring{from{transform:scale(.6);opacity:.6}to{transform:scale(1.5);opacity:0}}
+@media(prefers-reduced-motion:reduce){.net .pl,.net .ring{animation:none}}
+/* builder */
+.bld{background:var(--mist)}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin:30px 0 22px}
+.tab{border:2px solid var(--line);background:#fff;border-radius:14px;padding:12px 16px;font:600 .95rem Inter,sans-serif;cursor:pointer;color:var(--navy);display:flex;align-items:center;gap:8px}
+.tab[aria-selected=true]{border-color:var(--blue);background:var(--blue);color:#fff}
+.tab span{font-size:1.2rem}
+.bg{display:grid;grid-template-columns:1.4fr .9fr;gap:22px;align-items:start}
+@media(max-width:900px){.bg{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.items{padding:8px}
+.it{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;padding:14px 14px;border-radius:12px;cursor:pointer}
+.it:hover{background:var(--mist)}
+.it input{width:22px;height:22px;accent-color:var(--blue)}
+.it b{display:block;font-weight:600}
+.it small{color:var(--slate);font-size:.86rem;line-height:1.4;display:block}
+.it .pr{text-align:right;font-weight:700;white-space:nowrap}
+.it .pr small{font-weight:500}
+.it.off{opacity:.55}
+.tot{padding:24px;position:sticky;top:88px;background:var(--navy);color:#fff;border:0}
+.tot h3{font-size:1.5rem;margin-bottom:6px}
+.tot .row{display:flex;justify-content:space-between;align-items:baseline;padding:14px 0;border-bottom:1px solid #ffffff1f}
+.tot .row b{font:800 1.9rem "Bricolage Grotesque",sans-serif}
+.tot .row span{color:#b9c9de}
+.tot p{font-size:.86rem;color:#b9c9de;margin:14px 0 18px}
+.tot .btn{width:100%;justify-content:center}
+.why{font-size:.92rem;color:var(--slate);padding:14px 22px 20px;border-top:1px solid var(--line)}
+/* demos */
+.dg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:34px}
+.demo{display:flex;flex-direction:column;text-decoration:none;color:#fff;background:#10294b;border:1px solid #ffffff1a;border-radius:var(--r);overflow:hidden;transition:transform .2s,border-color .2s}
+.demo:hover{transform:translateY(-4px);border-color:var(--node)}
+.ph{height:210px;display:grid;place-items:center;background:linear-gradient(160deg,#167bff33,#0b1f3a)}
+.phone{width:118px;height:196px;margin-top:40px;border-radius:22px 22px 0 0;border:6px solid #e8eef6;border-bottom:0;background:#fff;padding:10px 8px;display:flex;flex-direction:column;gap:6px}
+.phone i{display:block;height:8px;border-radius:4px;background:var(--frost)}
+.phone i.h{height:38px;background:var(--c,#1262CC)}
+.phone i.s{width:60%}
+.phone i.b{height:16px;width:70%;background:var(--c,#1262CC);border-radius:8px;margin-top:4px}
+.demo .tx{padding:18px 20px 22px}
+.demo h3{font-size:1.25rem;margin-bottom:6px}
+.demo p{color:#b9c9de;font-size:.92rem}
+.demo .go{margin-top:12px;font-weight:700;color:var(--node);font-size:.92rem}
+.tag{display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#ffffff14;border-radius:6px;padding:4px 8px;margin-bottom:10px;color:var(--sky)}
+/* services */
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;margin-top:34px}
+.sv{padding:26px;text-decoration:none;display:block;transition:transform .2s}
+.sv:hover{transform:translateY(-3px)}
+.sv .ico{width:48px;height:48px;border-radius:14px;background:var(--frost);display:grid;place-items:center;margin-bottom:16px}
+.sv .ico svg{width:26px;height:26px;stroke:var(--blue);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sv h3{font-size:1.25rem;margin-bottom:6px}
+.sv p{color:var(--slate);font-size:.94rem}
+.sv .fr{margin-top:14px;font-weight:700;color:var(--blue)}
+/* honest */
+.hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px;background:var(--line);border-radius:var(--r);overflow:hidden;margin-top:34px;border:1px solid var(--line)}
+.hs div{background:#fff;padding:24px}
+.hs b{display:block;font:800 1.8rem "Bricolage Grotesque",sans-serif;color:var(--blue)}
+.hs span{color:var(--slate);font-size:.93rem}
+/* steps */
+.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:34px;counter-reset:s}
+.st div{padding:24px;border-radius:var(--r);background:#ffffff0a;border:1px solid #ffffff1a}
+.st div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--node);color:var(--navy);font:800 1.1rem "Bricolage Grotesque";margin-bottom:14px}
+.st h3{font-size:1.2rem;margin-bottom:6px}.st p{color:#b9c9de;font-size:.94rem}
+/* about */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+@media(max-width:860px){.ab{grid-template-columns:1fr}}
+.ab ul{list-style:none;padding:0;display:grid;gap:12px;margin-top:10px}
+.ab li{display:flex;gap:12px;align-items:flex-start}
+.ab li::before{content:"";flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--ok) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12l4 4 8-8'/%3E%3C/svg%3E") center/14px no-repeat}
+.big{padding:34px;background:linear-gradient(160deg,var(--navy2),var(--navy));color:#fff;border:0}
+.big img{width:64px;margin-bottom:16px}
+.big h3{font-size:1.7rem;margin-bottom:10px}
+.big p{color:#c4d3e6}
+/* cta + footer */
+.cta{text-align:center}
+.cta h2{max-width:18ch;margin-inline:auto}
+.cta .acts{justify-content:center;margin-top:26px}
+footer{background:#071629;color:#9fb3cb;padding:40px 0 110px;font-size:.88rem}
+footer .fg{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+footer img{height:30px}
+footer a{color:#cfe0f3}
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#0b1f3af2;backdrop-filter:blur(8px)}
+.mbar .btn{flex:1;justify-content:center;padding:13px}
+@media(max-width:700px){.mbar{display:flex}footer{padding-bottom:120px}}
+.concept{background:#ffd34d;color:#3a2a00;text-align:center;font-size:.82rem;font-weight:600;padding:7px 16px}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<div class="concept">Concept preview of the new AnyServe website. Not live yet.</div>
+<header><div class="w nv">
+  <a href="#top" aria-label="AnyServe home"><img src="anyserve-logo-horizontal-reversed.svg" alt="AnyServe" width="152" height="34"></a>
+  <nav><a href="#build">Build your setup</a><a href="#demos">Live demos</a><a href="#services">Services</a><a href="#prices">Honest prices</a><a href="#about">About</a></nav>
+  <a class="btn bn" data-wa="Hi AnyServe, I'd like some help with my business tech." href="#">WhatsApp us</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w hg">
+  <div>
+    <span class="lb">Richards Bay · KwaZulu-Natal</span>
+    <h1 class="disp" style="margin-top:14px">Your business,<br><em>switched on.</em></h1>
+    <p class="lead">Tills, Wi-Fi, cameras, websites and IT support from one local team. Pick your kind of business, see the full setup and its price, then send it to us on WhatsApp.</p>
+    <div class="acts">
+      <a class="btn bn" href="#build">Build my setup <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn bo" href="#demos">See live demos</a>
+    </div>
+    <div class="chips">
+      <span class="chip">Call-out <b data-p="callout"></b></span>
+      <span class="chip">Labour <b data-p="onsite_h"></b>/hour</span>
+      <span class="chip">No VAT added</span>
+      <span class="chip">Written quote first</span>
+    </div>
+  </div>
+  <svg class="net" viewBox="0 0 520 420" role="img" aria-label="AnyServe connects your till, Wi-Fi, cameras, website and backups">
+    <g id="lines">
+      <path class="ln" d="M260 210 L95 80"/><path class="ln" d="M260 210 L425 80"/><path class="ln" d="M260 210 L60 250"/><path class="ln" d="M260 210 L460 250"/><path class="ln" d="M260 210 L260 370"/>
+      <path class="pl" d="M260 210 L95 80"/><path class="pl" d="M260 210 L425 80" style="animation-delay:.6s"/><path class="pl" d="M260 210 L60 250" style="animation-delay:1.2s"/><path class="pl" d="M260 210 L460 250" style="animation-delay:1.8s"/><path class="pl" d="M260 210 L260 370" style="animation-delay:2.4s"/>
+    </g>
+    <circle class="ring" cx="260" cy="210" r="58"/>
+    <circle class="hub" cx="260" cy="210" r="52"/>
+    <image href="anyserve-mark.svg" x="228" y="178" width="64" height="64"/>
+    <g class="nd" transform="translate(40 52)"><rect width="110" height="56" rx="14"/><path class="ic" d="M16 18h20v14H16zM20 36h12M26 32v4"/><text x="46" y="33">Till</text></g>
+    <g class="nd" transform="translate(370 52)"><rect width="110" height="56" rx="14"/><path class="ic" d="M14 26a16 16 0 0 1 24 0M18 30a10 10 0 0 1 16 0M26 35h0"/><text x="46" y="33">Wi-Fi</text></g>
+    <g class="nd" transform="translate(4 222)"><rect width="112" height="56" rx="14"/><path class="ic" d="M14 22h16l8-4v16l-8-4H14z"/><text x="46" y="33">CCTV</text></g>
+    <g class="nd" transform="translate(404 222)"><rect width="112" height="56" rx="14"/><path class="ic" d="M26 16a12 12 0 1 0 0 24 12 12 0 0 0 0-24M14 28h24M26 16c-5 6-5 18 0 24M26 16c5 6 5 18 0 24"/><text x="44" y="33">Website</text></g>
+    <g class="nd" transform="translate(200 342)"><rect width="120" height="56" rx="14"/><path class="ic" d="M16 22c0-3 20-3 20 0v14c0 3-20 3-20 0zM16 22c0 3 20 3 20 0M16 29c0 3 20 3 20 0"/><text x="46" y="33">Backups</text></g>
+  </svg>
+</div></section>
+
+<section class="bld" id="build"><div class="w">
+  <span class="lb">Build your setup</span>
+  <h2>What do you run?</h2>
+  <p class="sub">Tap your kind of business. We fill in the setup most places like yours need. Switch items on or off and the price updates as you go.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <div class="bg">
+    <div class="card"><div class="items" id="items"></div><p class="why" id="why"></p></div>
+    <div class="card tot" aria-live="polite">
+      <h3 id="tname">Your setup</h3>
+      <div class="row"><span>Once-off</span><b id="once">R0</b></div>
+      <div class="row"><span>Per month</span><b id="month">R0</b></div>
+      <p>Starting prices in rand, no VAT added. Hardware is paid 100% upfront before we order it; labour and software on completion. Your written quote confirms the final price.</p>
+      <a class="btn bw" id="send" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Send this setup on WhatsApp</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="dark" id="demos"><div class="w">
+  <span class="lb">See it working</span>
+  <h2>Live demos you can open on your phone.</h2>
+  <p class="sub">These are working systems with made-up businesses. Book a room, place an order, open the school notices. This is exactly what your customers would see.</p>
+  <div class="dg">
+    <a class="demo" href="https://anyserve-demo.pages.dev/" target="_blank" rel="noopener"><div class="ph"><div class="phone" style="--c:#c2410c"><i class="h"></i><i></i><i class="s"></i><i></i><i class="b"></i></div></div><div class="tx"><span class="tag">Demo · restaurant</span><h3>Online ordering</h3><p>Menu, online orders and payment, linked to the AnyTill till.</p><div class="go">Open the demo →</div></div></a>
+    <a class="demo" href="https://demo.anyserve-bnb.pages.dev/" target="_blank" rel="noopener"><div class="ph"><div class="phone" style="--c:#0f766e"><i class="h"></i><i></i><i class="s"></i><i></i><i class="b"></i></div></div><div class="tx"><span class="tag">Demo · B&amp;B</span><h3>Book direct</h3><p>Live availability, PayFast payment and a QR gate pass. No Booking.com commission.</p><div class="go">Open the demo →</div></div></a>
+    <a class="demo" href="https://anyserve-schools.dark-limit-2627.workers.dev/s/ukuthula/" target="_blank" rel="noopener"><div class="ph"><div class="phone" style="--c:#1262CC"><i class="h"></i><i></i><i class="s"></i><i></i><i class="b"></i></div></div><div class="tx"><span class="tag">Demo · school</span><h3>School website &amp; parent portal</h3><p>Notices, events, applications and parent alerts, run from the principal's phone.</p><div class="go">Open the demo →</div></div></a>
+    <a class="demo" href="../anytill.html#demo" target="_blank" rel="noopener"><div class="ph"><div class="phone" style="--c:#0B1F3A"><i class="h"></i><i class="s"></i><i></i><i class="s"></i><i class="b"></i></div></div><div class="tx"><span class="tag">Try it · till</span><h3>AnyTill demo till</h3><p>Ring up an order and watch it move through the kitchen screen.</p><div class="go">Try the till →</div></div></a>
+  </div>
+</div></section>
+
+<section id="services"><div class="w">
+  <span class="lb">Services</span>
+  <h2>One team for all of it.</h2>
+  <p class="sub">No more calling the Wi-Fi guy, the camera guy and the website guy. If it plugs in or goes online, we look after it.</p>
+  <div class="sg">
+    <a class="card sv" href="../it-services.html"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>IT support &amp; repairs</h3><p>PCs, laptops, printers, email and Microsoft 365. Remote or on site.</p><div class="fr">Call-out <span data-p="callout"></span></div></a>
+    <a class="card sv" href="../networking.html"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M12 20h0"/></svg></div><h3>Networking &amp; Wi-Fi</h3><p>Routers, access points, cabling and guest Wi-Fi that reaches the back office.</p><div class="fr">From <span data-p="router"></span></div></a>
+    <a class="card sv" href="../cctv.html"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h12l4-2v10l-4-2H3zM7 13v6M4 19h6"/></svg></div><h3>CCTV</h3><p>Cameras installed and set up so you can watch from your phone.</p><div class="fr">4 cameras from <span data-p="cctv4"></span></div></a>
+    <a class="card sv" href="../websites.html"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18"/></svg></div><h3>Websites</h3><p>Starter, business, booking and school websites you can edit from your phone.</p><div class="fr">From <span data-p="web_basic"></span></div></a>
+    <a class="card sv" href="../anytill.html"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="12" rx="2"/><path d="M8 19h8l1 2H7zM8 8h8M8 11h5"/></svg></div><h3>AnyTill point of sale</h3><p>Our own till for restaurants and takeaways. Buy it once and own it.</p><div class="fr">From <span data-p="at_soft"></span></div></a>
+    <a class="card sv" href="../websites.html#cloud"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/></svg></div><h3>Cloud &amp; backup</h3><p>Your files backed up every day, with a copy kept somewhere safe.</p><div class="fr">From <span data-p="nas"></span></div></a>
+  </div>
+</div></section>
+
+<section class="bld" id="prices"><div class="w">
+  <span class="lb">Honest prices</span>
+  <h2>The numbers, upfront.</h2>
+  <p class="sub">The same rates for everyone, written down before we start.</p>
+  <div class="hs">
+    <div><b data-p="callout"></b><span>Call-out within 20 km of Richards Bay, then R7 per km</span></div>
+    <div><b><span data-p="onsite_h"></span>/h</b><span>Labour, on site or remote</span></div>
+    <div><b>100%</b><span>Hardware paid upfront, so we never pad prices to cover risk</span></div>
+    <div><b>R0 VAT</b><span>AnyServe is not VAT-registered, so no VAT is added</span></div>
+  </div>
+</div></section>
+
+<section class="dark"><div class="w">
+  <span class="lb">How it works</span>
+  <h2>From WhatsApp to working.</h2>
+  <div class="st">
+    <div><h3>Tell us what you need</h3><p>Send your setup from this page, or just WhatsApp a photo of the problem.</p></div>
+    <div><h3>Get a written quote</h3><p>Every item and price on one page, before any work starts.</p></div>
+    <div><h3>We install and train</h3><p>On site in KZN. Your team learns it before we leave.</p></div>
+    <div><h3>We stay on call</h3><p>Same team, same number, whenever something needs a hand.</p></div>
+  </div>
+</div></section>
+
+<section id="about"><div class="w ab">
+  <div>
+    <span class="lb">About AnyServe</span>
+    <h2>Local, and accountable.</h2>
+    <p class="sub">AnyServe is a Richards Bay company. You deal directly with the person who quotes, installs and supports your system.</p>
+    <ul>
+      <li>Registered company: AnyServe (Pty) Ltd, 2026/875731/07</li>
+      <li>We build our own software: AnyTill, booking sites and school portals</li>
+      <li>Your data stays yours, handled in line with POPIA</li>
+      <li>CCTV is installation only. We don't sell guarding or armed response</li>
+    </ul>
+  </div>
+  <div class="card big">
+    <img src="anyserve-mark.svg" alt="" width="64" height="64">
+    <h3 class="disp">Built for the way SA trades.</h3>
+    <p>Load-shedding, patchy signal, cash and card at the same counter. We build for how business really works here, not how it works in a brochure.</p>
+  </div>
+</div></section>
+
+<section class="dark cta"><div class="w">
+  <span class="lb">Let's talk</span>
+  <h2>Tell us about your business. We'll do the rest.</h2>
+  <div class="acts">
+    <a class="btn bw" data-wa="Hi AnyServe, I'd like a quote." href="#">WhatsApp 063 533 7858</a>
+    <a class="btn bo" href="mailto:info@anyserve.co.za">info@anyserve.co.za</a>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w fg">
+  <img src="anyserve-logo-horizontal-reversed.svg" alt="AnyServe" width="134" height="30">
+  <div>AnyServe (Pty) Ltd · Reg. 2026/875731/07 · Richards Bay, KZN · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></div>
+</div></footer>
+<div class="mbar"><a class="btn bp" href="#build">Build my setup</a><a class="btn bw" data-wa="Hi AnyServe, I'd like some help with my business tech." href="#">WhatsApp</a></div>
+
+<script src="../assets/js/config.js"></script>
+<script>
+(function(){
+var A=window.AS;
+// m = monthly. qty is fixed per item. Prices come from ../assets/js/config.js (one source for the whole site).
+var S={
+ rest:{i:'🍔',n:'Restaurant or takeaway',why:'Most takeaways start with one till, online ordering so regulars can order ahead, solid Wi-Fi and cameras over the counter and back door.',
+  it:[['at_refurb','AnyTill single till (refurbished)','Till PC, screen, slip printer, cash drawer, scanner, training',1],['at_kds','Kitchen display','Orders appear on a kitchen screen, no lost slips',0],['at_online','AnyTill Online ordering','Your menu online, orders straight to the till',1,1],['router','Router and Wi-Fi setup','Secure Wi-Fi, guest network for customers',1],['cctv4','4-camera CCTV','Watch the till and doors from your phone',1],['at_tv','TV menu board','Menu and specials on your TV',0]]},
+ shop:{i:'🛒',n:'Shop or spaza',why:'Shops need a fast till with a barcode scanner, cameras on the counter and stock room, and Wi-Fi that keeps card machines online.',
+  it:[['at_refurb','Till with barcode scanner (refurbished)','Fast counter sales with slips, cash drawer included',1],['cctv4','4-camera CCTV','Counter, door, stock room, outside',1],['router','Router and Wi-Fi setup','Keeps card machines and the till online',1],['web_basic','Starter website','Hours, specials, call and WhatsApp buttons',0]]},
+ office:{i:'💼',n:'Office',why:'A small office mostly needs someone on call, proper Wi-Fi and cabling, business email, and backups that actually get tested.',
+  it:[['plan_basic','IT Support Plan: Basic','2 support hours a month, priority booking, health check',1,1],['router','Router and Wi-Fi setup','Secure office and guest Wi-Fi',1],['m365','Microsoft 365 and email setup','Your own domain email on every device',1],['nas','Office backup (NAS)','Automatic daily backup of every PC',1],['cctv4','4-camera CCTV','Reception, doors and parking',0]]},
+ bnb:{i:'🛏️',n:'Guesthouse or B&B',why:'Guests book where it is easy. A booking site takes payment directly with no commission, and strong Wi-Fi gets you good reviews.',
+  it:[['web_guest','Booking website','Availability, PayFast, QR pass, Airbnb and Booking.com sync',1],['web_maint','Care & hosting: Business','Hosting, backups, booking checks, monthly edits',1,1],['router','Router and Wi-Fi setup','Guest Wi-Fi with its own password',1],['ap','Extra Wi-Fi access point','Signal that reaches every room',1],['cctv4','4-camera CCTV','Gate, parking and entrance',0]]},
+ school:{i:'🏫',n:'School',why:'Parents want notices on their phone. The school portal handles the website, notices, events and alerts for one monthly price.',
+  it:[['school','School website & parent portal','Website, notices, events, applications, parent alerts',1,1],['router','Router and Wi-Fi setup','Admin office network',1],['ap','Extra Wi-Fi access point','Staff room or library coverage',0],['cctv4','4-camera CCTV','Gate and admin block',0]]},
+ trade:{i:'🔧',n:'Trades, salon or mechanic',why:'When people search for you, they should find your number, prices and photos of your work, and reach you on WhatsApp in one tap.',
+  it:[['web_basic','Starter website','Services, photos, hours, call and WhatsApp buttons',1],['web_host','Care & hosting: Starter','Hosting, backups and small monthly edits',1,1],['web_pro','Upgrade to Business website','Several pages, gallery and a quote form instead',0],['m365','Business email','you@yourbusiness.co.za on your phone',0]]}
+};
+var cur='rest',on={},tabs=document.getElementById('tabs'),list=document.getElementById('items');
+function R(k){return A.R(A.prices[k])}
+function wa(t){return A.wa(t)||'mailto:info@anyserve.co.za?subject=Quote&body='+encodeURIComponent(t)}
+Object.keys(S).forEach(function(k){var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.innerHTML='<span aria-hidden="true">'+S[k].i+'</span>'+S[k].n;b.onclick=function(){pick(k)};b.dataset.k=k;tabs.appendChild(b)});
+function pick(k){cur=k;on={};S[k].it.forEach(function(x){on[x[0]]=!!x[3]});
+ tabs.querySelectorAll('.tab').forEach(function(b){b.setAttribute('aria-selected',b.dataset.k===k)});
+ list.innerHTML=S[k].it.map(function(x){return '<label class="it'+(x[3]?'':' off')+'" data-k="'+x[0]+'"><input type="checkbox"'+(x[3]?' checked':'')+'><span><b>'+x[1]+'</b><small>'+x[2]+'</small></span><span class="pr">'+R(x[0])+(x[4]?'<small>/month</small>':'')+'</span></label>'}).join('');
+ document.getElementById('why').textContent=S[k].why;document.getElementById('tname').textContent=S[k].n;draw()}
+list.addEventListener('change',function(e){var l=e.target.closest('.it');on[l.dataset.k]=e.target.checked;l.classList.toggle('off',!e.target.checked);draw()});
+function draw(){var o=0,m=0,lines=[];S[cur].it.forEach(function(x){if(!on[x[0]])return;var p=A.prices[x[0]];if(x[4])m+=p;else o+=p;lines.push('- '+x[1]+' ('+A.R(p)+(x[4]?'/month':'')+')')});
+ document.getElementById('once').textContent=A.R(o);document.getElementById('month').textContent=A.R(m);
+ document.getElementById('send').href=wa('Hi AnyServe, I built this setup on your website ('+S[cur].n+'):\n'+lines.join('\n')+'\nOnce-off from '+A.R(o)+', monthly from '+A.R(m)+'.\nPlease send me a quote.')}
+document.querySelectorAll('[data-p]').forEach(function(e){e.textContent=R(e.dataset.p)});
+document.querySelectorAll('[data-wa]').forEach(function(e){e.href=wa(e.dataset.wa);e.target='_blank';e.rel='noopener'});
+pick('rest');
+var io='IntersectionObserver' in window&&new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
+document.querySelectorAll('section .w > *, .sv, .demo, .hs div, .st div').forEach(function(e){if(io){e.classList.add('rv');io.observe(e)}});
+})();
+</script>
+</body>
+</html>
