@@ -4,12 +4,13 @@ window.AS={
   email:"info@anyserve.co.za",
   support:"support@anyserve.co.za",
   showPrices:true,                   // false = hide every rand amount (quote builder and helper)
-  prices:{remote:400,callout:250,onsite_h:550,diag:250,virus:550,printer:350,m365:450,m365_user:150,pcsetup:550,plan_basic:800,plan_biz:1800,
+  prices:{remote:350,callout:350,onsite_h:350,diag:250,virus:550,printer:350,m365:450,m365_user:150,pcsetup:550,plan_basic:800,plan_biz:1800,
     survey:500,router:650,ap:450,cable:550,switch:500,
     cctv4:6900,cctv8:11900,cam:1250,cctv_check:250,
     cloud_s:8000,cloud_m:11500,cloud_c:15000,care_s:1500,care_m:2500,care_c:3500,nas:1500,
-    anytill:3500,anytill_train:400,anytill_items:250,anytill_care:250,
-    pick10:150,pick25:250,wait:100,web_basic:2500,web_pro:3500,web_guest:4500,web_maint:350,web_host:150,web_page:350}
+    at_refurb:8900,at_new:16500,at_soft:2200,at_kds:1500,at_tv:1200,at_kiosk:2500,at_online:450,at_events:150,at_bundle:550,school:750,
+    
+    pick10:150,pick25:250,wait:100,web_basic:2500,web_pro:4500,web_guest:6500,web_maint:350,web_host:150,web_page:350}
 };
 AS.R=function(n){return "R"+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,",")};
 AS.P=function(id){return AS.showPrices?AS.R(AS.prices[id]):"on request"};
