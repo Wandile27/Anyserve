@@ -2,7 +2,7 @@
 window.AS={
   whatsapp:"",                       // WhatsApp number (digits) or "" to hide every WhatsApp button
   email:"info@anyserve.co.za",
-  w3key:"",                          // Web3Forms access key: forms email info@ directly when set
+  w3key:"27871441-e2f3-4b65-80b1-3f2e40f2cb84",                        // Web3Forms access key: forms email info@ directly when set
   support:"support@anyserve.co.za",
   showPrices:true,                   // false = hide every rand amount (quote builder and helper)
   prices:{remote:350,callout:350,onsite_h:350,diag:250,virus:550,printer:350,m365:450,m365_user:150,pcsetup:550,plan_basic:800,plan_biz:1800,
