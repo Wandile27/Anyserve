@@ -104,7 +104,7 @@ $("#send").onclick=async()=>{const d=data();msg("");
   form.style.display="none";$("#done").innerHTML=`<div class="f-out" style="display:block"><h3>Thank you, ${esc(d.name)}</h3><p>We have received your information and will be in touch soon.</p><a class="btn bp" href="../">Back to AnyServe</a></div>`;window.scrollTo({top:0,behavior:"smooth"})}
  catch(e){b.disabled=false;msg("");fallback("We could not send automatically. Please use one of the buttons below instead.")}};
 $("#cp").onclick=async()=>{try{await navigator.clipboard.writeText($("#pre").textContent);msg("Copied. Paste it into WhatsApp or an email.",0,"#omsg")}catch(e){msg("Select the text and copy it.",1,"#omsg")}};
-$("#wa").onclick=()=>window.open(`https://wa.me/${CONFIG.whatsapp}?text=`+encodeURIComponent($("#pre").textContent),"_blank","noopener");
+if(!CONFIG.whatsapp)$("#wa").style.display="none";$("#wa").onclick=()=>window.open(`https://wa.me/${CONFIG.whatsapp}?text=`+encodeURIComponent($("#pre").textContent),"_blank","noopener");
 $("#em").onclick=()=>{location.href=`mailto:${CONFIG.email[F.route]}?subject=`+encodeURIComponent(F.title+": "+(data().biz||data().name||""))+"&body="+encodeURIComponent($("#pre").textContent)};
 $("#pr").onclick=()=>print();
 }

@@ -105,6 +105,13 @@ header{position:sticky;top:0;z-index:30;background:#0b1f3aee;backdrop-filter:blu
 .shots .col{display:grid;gap:16px}
 @media(max-width:760px){.shots{grid-template-columns:1fr}}
 .shots figcaption{font-size:.85rem;color:var(--slate);margin-top:6px}
+.sg4{grid-template-columns:repeat(4,1fr)}@media(max-width:1000px){.sg4{grid-template-columns:repeat(2,1fr)}}@media(max-width:560px){.sg4{grid-template-columns:1fr}}
+.sg2{grid-template-columns:repeat(2,1fr)}@media(max-width:700px){.sg2{grid-template-columns:1fr}}
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}@media(max-width:820px){.cform{grid-template-columns:1fr}}
+.cform a{color:#fff}
+.qf{padding:24px;color:var(--navy)}.qf label{display:block;font-size:.85rem;font-weight:600;margin:12px 0 4px}
+.qf input,.qf select,.qf textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;font:inherit}
+.qf textarea{min-height:110px}.qnote{font-size:.9rem;margin-top:10px;color:var(--slate)}
 /* honest */
 .hs{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:2px;background:var(--line);border-radius:var(--r);overflow:hidden;margin-top:34px;border:1px solid var(--line)}
 .hs div{background:#fff;padding:24px}
@@ -145,18 +152,18 @@ footer a{color:#cfe0f3}
 <div class="concept">Concept preview of the new AnyServe website. Not live yet.</div>
 <header><div class="w nv">
   <a href="#top" aria-label="AnyServe home"><img src="anyserve-logo-horizontal-reversed.svg" alt="AnyServe" width="152" height="34"></a>
-  <nav><a href="#build">Build your setup</a><a href="#demos">Live demos</a><a href="#services">Services</a><a href="#prices">Honest prices</a><a href="#about">About</a></nav>
-  <a class="btn bn" data-wa="Hi AnyServe, I'd like some help with my business tech." href="#">WhatsApp us</a>
+  <nav><a href="#services">Services</a><a href="#build">Build your setup</a><a href="#software">Software</a><a href="#prices">Prices</a><a href="#about">About</a></nav>
+  <a class="btn bn" href="#contact">Get a quote</a>
 </div></header>
 
 <main id="top">
 <section class="hero"><div class="w">
     <span class="lb">Richards Bay · KwaZulu-Natal</span>
-    <h1 class="disp" style="margin-top:14px">Your business, <em>switched on.</em></h1>
-    <p class="lead">Tills, Wi-Fi, cameras, websites and IT support from one local team. Pick your kind of business, see the full setup and its price, then send it to us on WhatsApp.</p>
+    <h1 class="disp" style="margin-top:14px">IT, networks and CCTV, <em>sorted.</em></h1>
+    <p class="lead">One local team for your computers, Wi-Fi, cameras and backups, plus the till and website software that keep your business trading.</p>
     <div class="acts">
-      <a class="btn bn" href="#build">Build my setup <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a class="btn bo" href="#demos">See live demos</a>
+      <a class="btn bn" href="#services">Our services <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn bo" href="#contact">Get a quote</a>
     </div>
     <div class="chips">
       <span class="chip">Call-out <b data-p="callout"></b></span>
@@ -164,6 +171,18 @@ footer a{color:#cfe0f3}
       <span class="chip">No VAT added</span>
       <span class="chip">Written quote first</span>
     </div>
+</div></section>
+
+<section id="services"><div class="w">
+  <span class="lb">What we do</span>
+  <h2>IT support, networks, cameras and backups.</h2>
+  <p class="sub">No more calling the Wi-Fi guy, the camera guy and the computer guy. If it plugs in or goes online, we look after it, on site in KwaZulu-Natal or remotely.</p>
+  <div class="sg sg4">
+    <a class="card sv" href="../it-services.html"><img src="img/svc-it.webp" alt="Technician working on a computer" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>IT support &amp; repairs</h3><p>PCs, laptops, printers, email and Microsoft 365. Remote or on site.</p><div class="fr">Call-out <span data-p="callout"></span></div></a>
+    <a class="card sv" href="../networking.html"><img src="img/svc-net.webp" alt="Technician at a network cabinet" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M12 20h0"/></svg></div><h3>Networking &amp; Wi-Fi</h3><p>Routers, access points, cabling and guest Wi-Fi that reaches the back office.</p><div class="fr">From <span data-p="router"></span></div></a>
+    <a class="card sv" href="../cctv.html"><img src="img/svc-cctv.webp" alt="CCTV dome camera" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h12l4-2v10l-4-2H3zM7 13v6M4 19h6"/></svg></div><h3>CCTV</h3><p>Cameras installed and set up so you can watch from your phone.</p><div class="fr">4 cameras from <span data-p="cctv4"></span></div></a>
+    <a class="card sv" href="../websites.html#cloud"><img src="img/svc-cloud.webp" alt="Server racks" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/></svg></div><h3>Cloud &amp; backup</h3><p>Your files backed up every day, with a copy kept somewhere safe.</p><div class="fr">From <span data-p="nas"></span></div></a>
+  </div>
 </div></section>
 
 <section class="bld" id="build"><div class="w">
@@ -178,9 +197,33 @@ footer a{color:#cfe0f3}
       <div class="row"><span>Once-off</span><b id="once">R0</b></div>
       <div class="row"><span>Per month</span><b id="month">R0</b></div>
       <p>Starting prices in rand, no VAT added. Hardware is paid 100% upfront before we order it; labour and software on completion. Your written quote confirms the final price.</p>
-      <a class="btn bw" id="send" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Send this setup on WhatsApp</a>
+      <a class="btn bw" id="send" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Send this setup to AnyServe</a>
     </div>
   </div>
+</div></section>
+
+<section id="software"><div class="w">
+  <span class="lb">Software we build</span>
+  <h2>Websites and tills, built here.</h2>
+  <p class="sub">Alongside the IT work, we build and host our own software for local businesses: websites that take bookings and orders, and the AnyTill point of sale.</p>
+  <div class="sg sg2" id="websites">
+    <a class="card sv" href="../websites.html"><img src="img/demo-restaurant.webp" alt="Website on a phone" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18"/></svg></div><h3>Websites</h3><p>Starter, business, booking and school websites you can edit from your phone.</p><div class="fr">From <span data-p="web_basic"></span></div></a>
+    <a class="card sv" href="../anytill.html"><img src="img/anytill-till.webp" alt="AnyTill till screen" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="12" rx="2"/><path d="M8 19h8l1 2H7zM8 8h8M8 11h5"/></svg></div><h3>AnyTill point of sale</h3><p>Our own till for restaurants and takeaways. Buy it once and own it.</p><div class="fr">From <span data-p="at_soft"></span></div></a>
+  </div>
+</div></section>
+
+<section class="bld" id="anytill"><div class="w">
+  <span class="lb">AnyTill, our own till</span>
+  <h2>Real screens, not mock-ups.</h2>
+  <p class="sub">This is the AnyTill software we install: the till, the kitchen screen and the owner's dashboard. It keeps selling when the internet or power drops.</p>
+  <div class="shots">
+    <figure style="margin:0"><img src="img/anytill-till.webp" alt="AnyTill till with menu and order" loading="lazy"><figcaption>The till: tap the menu, take cash or card, print the slip.</figcaption></figure>
+    <div class="col">
+      <figure style="margin:0"><img src="img/anytill-kds.webp" alt="AnyTill kitchen display" loading="lazy"><figcaption>Kitchen screen: no lost paper slips.</figcaption></figure>
+      <figure style="margin:0"><img src="img/anytill-dashboard.webp" alt="AnyTill sales dashboard" loading="lazy"><figcaption>Dashboard: today's sales at a glance.</figcaption></figure>
+    </div>
+  </div>
+  <p style="margin-top:22px"><a class="btn bp" href="../anytill.html">See AnyTill prices</a></p>
 </div></section>
 
 <section class="dark" id="demos"><div class="w">
@@ -193,34 +236,6 @@ footer a{color:#cfe0f3}
     <a class="demo" href="https://anyserve-schools.dark-limit-2627.workers.dev/s/ukuthula/" target="_blank" rel="noopener"><div class="ph"><img src="img/demo-school.webp" alt="Ukuthula school website demo on a phone" loading="lazy"></div><div class="tx"><span class="tag">Demo · school</span><h3>School website &amp; parent portal</h3><p>Ukuthula Secondary: notices, events, applications and parent alerts, run from the principal's phone.</p><div class="go">Open the demo →</div></div></a>
     <a class="demo" href="../anytill.html#demo" target="_blank" rel="noopener"><div class="ph wide"><img src="img/anytill-till.webp" alt="AnyTill till screen" loading="lazy"></div><div class="tx"><span class="tag">Try it · till</span><h3>AnyTill demo till</h3><p>Ring up an order and watch it move through the kitchen screen.</p><div class="go">Try the till →</div></div></a>
   </div>
-</div></section>
-
-<section id="services"><div class="w">
-  <span class="lb">Services</span>
-  <h2>One team for all of it.</h2>
-  <p class="sub">No more calling the Wi-Fi guy, the camera guy and the website guy. If it plugs in or goes online, we look after it.</p>
-  <div class="sg">
-    <a class="card sv" href="../it-services.html"><img src="img/svc-it.webp" alt="Technician working on a computer" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div><h3>IT support &amp; repairs</h3><p>PCs, laptops, printers, email and Microsoft 365. Remote or on site.</p><div class="fr">Call-out <span data-p="callout"></span></div></a>
-    <a class="card sv" href="../networking.html"><img src="img/svc-net.webp" alt="Technician at a network cabinet" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0M12 20h0"/></svg></div><h3>Networking &amp; Wi-Fi</h3><p>Routers, access points, cabling and guest Wi-Fi that reaches the back office.</p><div class="fr">From <span data-p="router"></span></div></a>
-    <a class="card sv" href="../cctv.html"><img src="img/svc-cctv.webp" alt="CCTV dome camera" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h12l4-2v10l-4-2H3zM7 13v6M4 19h6"/></svg></div><h3>CCTV</h3><p>Cameras installed and set up so you can watch from your phone.</p><div class="fr">4 cameras from <span data-p="cctv4"></span></div></a>
-    <a class="card sv" href="../websites.html"><img src="img/demo-restaurant.webp" alt="Website on a phone" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-3 3.5-3 14.5 0 18M12 3c3 3.5 3 14.5 0 18"/></svg></div><h3>Websites</h3><p>Starter, business, booking and school websites you can edit from your phone.</p><div class="fr">From <span data-p="web_basic"></span></div></a>
-    <a class="card sv" href="../anytill.html"><img src="img/anytill-till.webp" alt="AnyTill till screen" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="12" rx="2"/><path d="M8 19h8l1 2H7zM8 8h8M8 11h5"/></svg></div><h3>AnyTill point of sale</h3><p>Our own till for restaurants and takeaways. Buy it once and own it.</p><div class="fr">From <span data-p="at_soft"></span></div></a>
-    <a class="card sv" href="../websites.html#cloud"><img src="img/svc-cloud.webp" alt="Server racks" loading="lazy"><div class="ico"><svg viewBox="0 0 24 24"><path d="M7 18h10a4 4 0 0 0 .5-8A6 6 0 0 0 6 9a4.5 4.5 0 0 0 1 9z"/></svg></div><h3>Cloud &amp; backup</h3><p>Your files backed up every day, with a copy kept somewhere safe.</p><div class="fr">From <span data-p="nas"></span></div></a>
-  </div>
-</div></section>
-
-<section class="bld"><div class="w">
-  <span class="lb">AnyTill, our own till</span>
-  <h2>Real screens, not mock-ups.</h2>
-  <p class="sub">This is the AnyTill software we install: the till, the kitchen screen and the owner's dashboard. It keeps selling when the internet or power drops.</p>
-  <div class="shots">
-    <figure style="margin:0"><img src="img/anytill-till.webp" alt="AnyTill till with menu and order" loading="lazy"><figcaption>The till: tap the menu, take cash or card, print the slip.</figcaption></figure>
-    <div class="col">
-      <figure style="margin:0"><img src="img/anytill-kds.webp" alt="AnyTill kitchen display" loading="lazy"><figcaption>Kitchen screen: no lost paper slips.</figcaption></figure>
-      <figure style="margin:0"><img src="img/anytill-dashboard.webp" alt="AnyTill sales dashboard" loading="lazy"><figcaption>Dashboard: today's sales at a glance.</figcaption></figure>
-    </div>
-  </div>
-  <p style="margin-top:22px"><a class="btn bp" href="../anytill.html">See AnyTill prices</a></p>
 </div></section>
 
 <section class="bld" id="prices"><div class="w">
@@ -237,12 +252,12 @@ footer a{color:#cfe0f3}
 
 <section class="dark"><div class="w">
   <span class="lb">How it works</span>
-  <h2>From WhatsApp to working.</h2>
+  <h2>From first message to working.</h2>
   <div class="st">
-    <div><h3>Tell us what you need</h3><p>Send your setup from this page, or just WhatsApp a photo of the problem.</p></div>
+    <div><h3>Tell us what you need</h3><p>Send your setup from this page, or fill in the quick form below.</p></div>
     <div><h3>Get a written quote</h3><p>Every item and price on one page, before any work starts.</p></div>
     <div><h3>We install and train</h3><p>On site in KZN. Your team learns it before we leave.</p></div>
-    <div><h3>We stay on call</h3><p>Same team, same number, whenever something needs a hand.</p></div>
+    <div><h3>We stay on call</h3><p>Same team, whenever something needs a hand. Remote support first, on site when needed.</p></div>
   </div>
 </div></section>
 
@@ -265,13 +280,23 @@ footer a{color:#cfe0f3}
   </div>
 </div></section>
 
-<section class="dark cta"><div class="w">
-  <span class="lb">Let's talk</span>
-  <h2>Tell us about your business. We'll do the rest.</h2>
-  <div class="acts">
-    <a class="btn bw" data-wa="Hi AnyServe, I'd like a quote." href="#">WhatsApp 063 533 7858</a>
-    <a class="btn bo" href="mailto:info@anyserve.co.za">info@anyserve.co.za</a>
+<section class="dark" id="contact"><div class="w cform">
+  <div>
+    <span class="lb">Get a quote</span>
+    <h2>Tell us what you need.</h2>
+    <p class="sub">A short description is enough. We reply by email the same business day with questions or a written quote.</p>
+    <p class="sub" style="margin-top:18px"><svg style="width:18px;height:18px;vertical-align:-3px;margin-right:6px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:info@anyserve.co.za">info@anyserve.co.za</a></p>
   </div>
+  <form id="qf" class="card qf">
+    <label for="qn">Your name</label><input id="qn" required autocomplete="name">
+    <label for="qb">Business name</label><input id="qb" autocomplete="organization">
+    <label for="qe">Email</label><input id="qe" type="email" required autocomplete="email">
+    <label for="qs">What is it about?</label>
+    <select id="qs"><option>IT support or repairs</option><option>Networking and Wi-Fi</option><option>CCTV</option><option>Cloud and backup</option><option>Website</option><option>AnyTill point of sale</option><option>Something else</option></select>
+    <label for="qm">Details</label><textarea id="qm" required placeholder="What do you need, where, and by when?"></textarea>
+    <button class="btn bp" style="margin-top:14px;width:100%;justify-content:center">Send</button>
+    <p id="qr" class="qnote" role="status"></p>
+  </form>
 </div></section>
 </main>
 
@@ -279,7 +304,7 @@ footer a{color:#cfe0f3}
   <img src="anyserve-logo-horizontal-reversed.svg" alt="AnyServe" width="134" height="30">
   <div>AnyServe (Pty) Ltd · Reg. 2026/875731/07 · Richards Bay, KZN · <a href="../terms.html">Terms</a> · <a href="../privacy.html">Privacy</a></div>
 </div></footer>
-<div class="mbar"><a class="btn bp" href="#build">Build my setup</a><a class="btn bw" data-wa="Hi AnyServe, I'd like some help with my business tech." href="#">WhatsApp</a></div>
+<div class="mbar"><a class="btn bo" style="color:#fff" href="#services">Services</a><a class="btn bp" href="#contact">Get a quote</a></div>
 
 <script src="../assets/js/config.js"></script>
 <script>
@@ -315,6 +340,10 @@ function draw(){var o=0,m=0,lines=[];S[cur].it.forEach(function(x){if(!on[x[0]])
 document.querySelectorAll('[data-p]').forEach(function(e){e.textContent=R(e.dataset.p)});
 document.querySelectorAll('[data-wa]').forEach(function(e){e.href=wa(e.dataset.wa);e.target='_blank';e.rel='noopener'});
 pick('rest');
+document.getElementById('qf').addEventListener('submit',async function(e){e.preventDefault();var g=function(i){return document.getElementById(i).value.trim()},r=document.getElementById('qr');
+ var subj='Website enquiry: '+g('qs')+(g('qb')?' ('+g('qb')+')':''),body=g('qm')+'\n\n'+g('qn')+(g('qb')?', '+g('qb'):'')+'\n'+g('qe');
+ if(A.w3key){try{var x=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:A.w3key,subject:subj,from_name:g('qn'),email:g('qe'),message:body,botcheck:''})});if((await x.json()).success){r.textContent='Thank you. We will reply by email, usually the same business day.';this.reset();return}}catch(err){}}
+ location.href='mailto:'+A.email+'?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);r.textContent='Your email app should open with the message ready to send.'});
 var io='IntersectionObserver' in window&&new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
 document.querySelectorAll('section .w > *, .sv, .demo, .hs div, .st div').forEach(function(e){if(io){e.classList.add('rv');io.observe(e)}});
 })();
