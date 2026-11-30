@@ -1,0 +1,6 @@
+Concept v8 images. Photos: Pixabay (Pixabay Content License, free for commercial use). anytill-*.webp: real AnyTill screenshots (AnyServe). demo-*.webp: real screenshots of AnyServe demo sites.
+hero.webp: Pixabay https://pixabay.com/photos/engineer-fiber-fieldengineer-2558705/ by StockSnap (Pixabay Content License)
+svc-it.webp: Pixabay https://pixabay.com/photos/service-computers-repair-428539/ by jarmoluk (Pixabay Content License)
+svc-net.webp: Pixabay https://pixabay.com/photos/network-cabling-installation-7483084/ by RodDIYguy (Pixabay Content License)
+svc-cctv.webp: Pixabay https://pixabay.com/photos/cctv-security-camera-camera-7267534/ by WebTechExperts (Pixabay Content License)
+svc-cloud.webp: Pixabay https://pixabay.com/photos/server-cloud-development-business-1235959/ by ColossusCloud (Pixabay Content License)
