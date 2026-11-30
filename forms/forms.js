@@ -2,7 +2,7 @@
 const CONFIG={
   /* Optional automatic delivery via Web3Forms (web3forms.com). Create one free access key per destination email,
      then paste them here. Leave empty to use the email / WhatsApp / copy fallback (no setup needed). */
-  keys:{sales:"",support:""},
+  keys:{sales:"27871441-e2f3-4b65-80b1-3f2e40f2cb84",support:"27871441-e2f3-4b65-80b1-3f2e40f2cb84"},
   email:{sales:"info@anyserve.co.za",support:"support@anyserve.co.za"},
   whatsapp:"",   /* AnyServe WhatsApp, digits only e.g. 27XXXXXXXXX. Empty lets the sender choose the contact. */
   home:"https://anyserve.co.za"
