@@ -1,16 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://anyserve.co.za/</loc></url>
-  <url><loc>https://anyserve.co.za/it-services.html</loc></url>
-  <url><loc>https://anyserve.co.za/networking.html</loc></url>
-  <url><loc>https://anyserve.co.za/cctv.html</loc></url>
-  <url><loc>https://anyserve.co.za/solutions.html</loc></url>
-  <url><loc>https://anyserve.co.za/websites.html</loc></url>
-  <url><loc>https://anyserve.co.za/anytill.html</loc></url>
-  <url><loc>https://anyserve.co.za/quote.html</loc></url>
-  <url><loc>https://anyserve.co.za/forms/</loc></url>
-  <url><loc>https://anyserve.co.za/terms.html</loc></url>
-  <url><loc>https://anyserve.co.za/privacy.html</loc></url>
-  <url><loc>https://anyserve.co.za/refunds.html</loc></url>
-  <url><loc>https://anyserve.co.za/why.html</loc></url>
+  <url><loc>https://anyserve.co.za/</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/it-services</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/networking</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/cctv</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/solutions</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/anytill</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/anytill-spaza</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/websites</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/why</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/quote</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/terms</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/privacy</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/refunds</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://anyserve.co.za/forms/</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>
