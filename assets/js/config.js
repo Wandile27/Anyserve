@@ -10,6 +10,7 @@ window.AS={
     cctv4:6900,cctv8:11900,cam:1250,cctv_check:250,
     cloud_s:8000,cloud_m:11500,cloud_c:15000,care_s:1500,care_m:2500,care_c:3500,nas:1500,
     at_refurb:8900,at_new:16500,at_soft:2200,at_kds:1500,at_tv:1200,at_kiosk:2500,at_online:450,at_events:150,at_bundle:550,school:750,
+    ap_spaza:2500,ap_butchery:3000,ap_replace:500,
     
     pick10:150,pick25:250,wait:100,web_basic:2500,web_pro:4500,web_guest:6500,web_maint:350,web_host:150,web_page:350}
 };
