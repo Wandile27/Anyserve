@@ -1,6 +1,6 @@
 /* AnyServe site settings. Edit here, then redeploy. */
 window.AS={
-  whatsapp:"",                       // WhatsApp number (digits) or "" to hide every WhatsApp button
+  whatsapp:"27632321492", phone:"063 232 1492", tel:"+27632321492",                       // WhatsApp number (digits) or "" to hide every WhatsApp button
   email:"info@anyserve.co.za",
   w3key:"27871441-e2f3-4b65-80b1-3f2e40f2cb84",                        // Web3Forms access key: forms email info@ directly when set
   support:"support@anyserve.co.za",
