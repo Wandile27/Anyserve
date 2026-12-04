@@ -1,4 +1,6 @@
 (function(){var $=function(s){return document.querySelector(s)},$$=function(s){return [].slice.call(document.querySelectorAll(s))};
 var bg=$('.bg'),lk=$('.lk');if(bg){bg.addEventListener('click',function(){bg.setAttribute('aria-expanded',lk.classList.toggle('o'))});$$('.lk a').forEach(function(a){a.addEventListener('click',function(){lk.classList.remove('o')})})}
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});$$('.rv').forEach(function(el){io.observe(el)})}else{$$('.rv').forEach(function(el){el.classList.add('in')})}
+/* phones + small screens: the menu as buttons at the top of the page, not only behind the menu button (4 Dec 2026) */
+var top=document.querySelector('main section .w');if(lk&&top&&!document.querySelector('.mnav')){var mn=document.createElement('nav');mn.className='mnav';mn.setAttribute('aria-label','Main menu');$$('.lk a').forEach(function(a){if(a.classList.contains('btn'))return;var c=a.cloneNode(true);c.removeAttribute('class');mn.appendChild(c)});top.insertBefore(mn,top.firstChild)}
 $$('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()})})();

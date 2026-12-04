@@ -44,3 +44,7 @@
 @media(min-width:1340px){.lk{gap:17px;font-size:.85rem}.lk .btn{padding:9px 14px;font-size:.8rem}}
 #hf svg,#hp header svg{width:20px;height:20px;background:none;padding:0;border-radius:0}
 .c.pop{overflow:visible}
+
+/* phones + small screens: menu buttons at the top of every page (4 Dec 2026) */
+.mnav{display:none}
+@media(max-width:1339px){.mnav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px;grid-column:1/-1;width:100%}.mnav a{display:inline-flex;align-items:center;min-height:40px;padding:8px 14px;border-radius:999px;border:1.5px solid #ffffff40;background:#ffffff14;color:#fff;font-size:.9rem;font-weight:600;text-decoration:none;line-height:1.1}.mnav a[aria-current]{background:#fff;color:#0B1F3A;border-color:#fff}}
