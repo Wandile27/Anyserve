@@ -1,0 +1,30 @@
+/* AnyServe site motion (owner's Motion & Mobile Craft Bible, 15 Dec 2026): the same feel as the AnyTill apps.
+   Small and quick, transform and opacity only. All of it is off with reduced motion. */
+:root{--mo-spring:cubic-bezier(.34,1.45,.64,1);--mo-smooth:cubic-bezier(.22,1,.36,1)}
+@keyframes mo-page{from{opacity:0;transform:translateY(8px)}}
+html.mo body>main,html.mo body>.hero{animation:mo-page 360ms var(--mo-smooth) both}
+a,button,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.btn,button{transition:transform 150ms var(--mo-spring),background-color 160ms var(--mo-smooth),border-color 160ms var(--mo-smooth),color 160ms var(--mo-smooth),box-shadow 200ms var(--mo-smooth)}
+.btn:active,button:active:not(:disabled){transform:scale(.96)!important}
+/* cards lift a little under the mouse and give when pressed */
+.mo-card{transition:transform 200ms var(--mo-spring),box-shadow 220ms var(--mo-smooth)}
+@media (hover:hover) and (pointer:fine){.mo-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(11,31,58,.12)}}
+a.mo-card:active,.mo-card a:active{transform:scale(.985)}
+/* blocks cascade in as you scroll */
+html.mo .mo-rv{opacity:0;transform:translateY(14px) scale(.985)}
+html.mo .mo-rv.mo-in{opacity:1;transform:none;transition:opacity 420ms var(--mo-smooth) var(--mo-d,0ms),transform 520ms var(--mo-spring) var(--mo-d,0ms)}
+html.mo .mo-rv.mo-in.mo-card{transition:opacity 420ms var(--mo-smooth) var(--mo-d,0ms),transform 520ms var(--mo-spring) var(--mo-d,0ms),box-shadow 220ms var(--mo-smooth)}
+html.mo .mo-rv.mo-in.mo-done{transition:transform 200ms var(--mo-spring),box-shadow 220ms var(--mo-smooth)}
+/* the chosen tab's highlight slides; the menu has a pill that follows the mouse */
+.mo-host{position:relative;isolation:isolate}
+.mo-host>*:not(.mo-glide):not(.mo-hover){position:relative;z-index:1}
+.mo-glide{position:absolute;z-index:0;pointer-events:none;will-change:transform,width,height}
+.mo-gliding{background:transparent!important;border-color:transparent!important}
+.mo-hover{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:999px;background:rgba(255,255,255,.12);opacity:0;transition:transform 300ms var(--mo-spring),width 300ms var(--mo-spring),opacity 180ms var(--mo-smooth)}
+.mo-hover.light{background:rgba(10,77,168,.08)}
+@media (prefers-reduced-motion:reduce){
+  html.mo body>main,html.mo body>.hero{animation:none}
+  .btn,button,.mo-card,.mo-hover{transition:none!important}
+  .btn:active,button:active:not(:disabled),.mo-card:hover,a.mo-card:active{transform:none!important}
+  html.mo .mo-rv{opacity:1;transform:none}
+}
