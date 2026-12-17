@@ -4,11 +4,40 @@
   if(!window.matchMedia||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   var d=document,$$=function(s,r){return Array.prototype.slice.call((r||d).querySelectorAll(s))};
   d.documentElement.classList.add('mo');
+  // film touch: headline words pop in one by one; an <em> becomes a highlight pill
+  $$('h1,section h2').forEach(function(h){
+    if(h.closest('header')||h.querySelector('img,svg,a,button,input,br'))return;
+    var parts=[];
+    Array.prototype.forEach.call(h.childNodes,function(n){
+      if(n.nodeType===3){n.textContent.split(/(\s+)/).forEach(function(t){
+        if(!t)return;
+        if(/^\s+$/.test(t)){parts.push(d.createTextNode(t));return}
+        var s=d.createElement('span');s.className='mo-w';s.textContent=t;parts.push(s)})}
+      else if(n.nodeType===1){var s=d.createElement('span');s.className='mo-w'+(n.tagName==='EM'?' mo-hl':'');s.textContent=n.textContent;parts.push(s)}
+    });
+    if(!parts.length)return;
+    h.setAttribute('aria-label',h.textContent.replace(/\s+/g,' ').trim());
+    h.textContent='';
+    parts.forEach(function(p){if(p.nodeType===1)p.setAttribute('aria-hidden','true');h.appendChild(p)});
+    $$('.mo-w',h).forEach(function(w,i){w.style.setProperty('--mo-wd',(Math.min(i,10)*70+(w.classList.contains('mo-hl')?120:0))+'ms')});
+    h.classList.add('mo-h');
+    var go=function(){h.classList.add('mo-go')};
+    var r=h.getBoundingClientRect();
+    if(r.top<innerHeight&&r.bottom>0)requestAnimationFrame(function(){requestAnimationFrame(go)});
+    else if('IntersectionObserver' in window){var o=new IntersectionObserver(function(es){if(es[0].isIntersecting){go();o.disconnect()}},{threshold:.2});o.observe(h)}
+    else go();
+    setTimeout(go,6000);
+  });
+  // hero: cycle through kinds of business
+  $$('.cyc[data-words]').forEach(function(c){
+    var w=c.getAttribute('data-words').split('|'),i=0;
+    setInterval(function(){if(d.hidden)return;i=(i+1)%w.length;c.textContent=w[i];c.classList.add('flip');setTimeout(function(){c.classList.add('flip-off');c.className=c.className.replace(/\s*flip(-off)?/g,'')},560)},1400);
+  });
   var CARDS='.card,.c,.demo,.ph,.st,.cd,.plan,.price,.tile';
   $$(CARDS).forEach(function(el){if(!el.closest('header'))el.classList.add('mo-card')});
   // cascade: blocks the page does not already reveal (.rv) rise in turn, 40ms apart inside each group
   var items=$$(CARDS+',.shots>*,.sg>*,section h2,section .lead').filter(function(el){
-    return !el.classList.contains('rv')&&!el.closest('.rv')&&!el.closest('header')&&!el.closest('[hidden]')&&!(el.parentElement&&el.parentElement.closest('.mo-rv'));
+    return !el.classList.contains('mo-h')&&!el.classList.contains('rv')&&!el.closest('.rv')&&!el.closest('header')&&!el.closest('[hidden]')&&!(el.parentElement&&el.parentElement.closest('.mo-rv'));
   });
   items.forEach(function(el){
     var i=el.parentElement?Array.prototype.indexOf.call(el.parentElement.children,el):0;

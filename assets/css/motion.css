@@ -22,7 +22,21 @@ html.mo .mo-rv.mo-in.mo-done{transition:transform 200ms var(--mo-spring),box-sha
 .mo-gliding{background:transparent!important;border-color:transparent!important}
 .mo-hover{position:absolute;left:0;top:0;z-index:0;pointer-events:none;border-radius:999px;background:rgba(255,255,255,.12);opacity:0;transition:transform 300ms var(--mo-spring),width 300ms var(--mo-spring),opacity 180ms var(--mo-smooth)}
 .mo-hover.light{background:rgba(10,77,168,.08)}
+/* Film touch (17 Dec 2026): the same feel as the AnyServe adverts. Headline words pop up and flip in one by one,
+   the key word lands in a highlight pill, cards swing in with a little 3D, and the hero cycles through kinds of business. */
+html.mo .mo-h .mo-w{display:inline-block;opacity:0;transform:perspective(700px) translateY(.5em) rotateX(-70deg) scale(.6);transform-origin:50% 100%}
+html.mo .mo-h.mo-go .mo-w{opacity:1;transform:none;transition:opacity 260ms var(--mo-smooth) var(--mo-wd,0ms),transform 620ms var(--mo-spring) var(--mo-wd,0ms)}
+.mo-hl{display:inline-block;padding:0 .22em .08em;border-radius:.24em;background:var(--blue,#1262cc);color:#fff!important;box-shadow:0 .25em .7em rgba(18,98,204,.35)}
+html.mo .mo-rv.mo-card{transform:perspective(900px) translateY(30px) rotateX(-16deg) scale(.95);transform-origin:50% 100%}
+html.mo .mo-rv.mo-card.mo-in{transform:none}
+.cyc-line{margin-top:18px;font:700 clamp(1.15rem,2.6vw,1.6rem)/1.35 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.01em}
+.cyc{display:inline-block;padding:0 .3em .06em;border-radius:.3em;background:var(--blue,#1262cc);color:#fff;transform-origin:50% 100%}
+.cyc.flip{animation:mo-cyc 520ms var(--mo-spring)}
+@keyframes mo-cyc{from{opacity:0;transform:perspective(600px) translateY(.6em) rotateX(-80deg) scale(.6)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media (prefers-reduced-motion:reduce){
+  html.mo .mo-h .mo-w{opacity:1;transform:none}
+  .cyc.flip{animation:none}
   html.mo body>main,html.mo body>.hero{animation:none}
   .btn,button,.mo-card,.mo-hover{transition:none!important}
   .btn:active,button:active:not(:disabled),.mo-card:hover,a.mo-card:active{transform:none!important}
