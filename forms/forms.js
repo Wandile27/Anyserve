@@ -5,7 +5,9 @@ const CONFIG={
   keys:{sales:"27871441-e2f3-4b65-80b1-3f2e40f2cb84",support:"27871441-e2f3-4b65-80b1-3f2e40f2cb84"},
   email:{sales:"info@anyserve.co.za",support:"support@anyserve.co.za"},
   whatsapp:"",   /* AnyServe WhatsApp, digits only e.g. 27XXXXXXXXX. Empty lets the sender choose the contact. */
-  home:"https://anyserve.co.za"
+  home:"https://anyserve.co.za",
+  /* Copy of each request to Wandile's Telegram with a drafted reply (anyserve-automation/ops/lead-relay). Empty = off. */
+  relay:"https://anyserve-lead-relay.dark-limit-2627.workers.dev/"
 };
 
 /* ---- field helpers: [name,label,type,hint,options,wide] ---- */
@@ -61,7 +63,7 @@ const hero=(eb,t,d)=>`<section class="hero" style="padding:118px 0 56px"><div cl
 if(id==="hub"){
   app.innerHTML=hero("Request forms","Tell us what you need.","Pick the form that fits. The more detail you give, the faster and more accurate our quote.")+`<section class="alt" style="padding:48px 0 90px"><div class="w"><div class="cd" style="margin-top:0">${Object.entries(FORMS).map(([k,f])=>`<a class="c" href="${k}.html">${icon(f.icon)}<h3>${f.title}</h3><p>${f.desc}</p><span class="lb" style="margin-top:8px">Open form &rarr;</span></a>`).join("")}</div></div></section>`;
 }else{
-const F=FORMS[id];
+const F=FORMS[id];const T0=Date.now();
 const secs=[...F.secs,{t:F.secs.length+1+". Confirm",d:"",f:[Ag("consent","Consent",["I agree that AnyServe may store and use this information to respond to my request (POPIA). See the privacy policy."])]}];
 const KEY="anyserve_"+id+"_v1";
 app.innerHTML=hero(F.eyebrow,F.title,F.desc)+`<div class="f-bar"><div class="w f-wrap"><div class="f-prog"><i id="pg"></i></div><small id="pt"></small></div></div>
@@ -95,6 +97,7 @@ $("#send").onclick=async()=>{const d=data();msg("");
  if(!d.name||!(d.phone||d.mail)){msg("Please enter your name and a phone number or email so we can reach you.",1);$("#name").focus();return}
  if(!d.consent.length){msg("Please tick the consent box at the bottom.",1);return}
  if($("#bot").checked)return;
+ try{if(CONFIG.relay)fetch(CONFIG.relay,{method:"POST",keepalive:true,headers:{"Content-Type":"application/json"},body:JSON.stringify({v:1,form:id,title:F.title,ms:Date.now()-T0,hp:"",data:d,summary:summary()})}).catch(()=>{})}catch(e){}
  const key=CONFIG.keys[F.route];
  if(!key){fallback("Send this to AnyServe with one of the buttons below.");return}
  const b=$("#send");b.disabled=true;msg("Sending…");
